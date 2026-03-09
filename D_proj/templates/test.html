@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>ASD Test</title>
+
+<link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+
+</head>
+
+<body>
+
+<header>
+<h1>ASD Weekly Behaviour Test (5 Weeks)</h1>
+</header>
+
+<form action="/predict" method="POST" class="form">
+
+<h2>Week Based Behaviour Scores</h2>
+
+<div class="grid">
+
+{% for i in range(1,11) %}
+
+<label>
+A{{i}} Score
+<input type="number" name="A{{i}}" required>
+</label>
+
+{% endfor %}
+
+<label>Social Responsiveness
+<input type="number" name="Social_Responsiveness_Scale">
+</label>
+
+<label>Age
+<input type="number" name="Age">
+</label>
+
+<label>Qchat Score
+<input type="number" name="Qchat_10_Score">
+</label>
+
+<label>Speech Delay
+<input type="number" name="Speech_Delay">
+</label>
+
+<label>Learning Disorder
+<input type="number" name="Learning_disorder">
+</label>
+
+<label>Genetic Disorders
+<input type="number" name="Genetic_Disorders">
+</label>
+
+<label>Depression
+<input type="number" name="Depression">
+</label>
+
+<label>Global Development Delay
+<input type="number" name="Global_developoental_delay">
+</label>
+
+<label>Behavioural Issues
+<input type="number" name="SocialORBehavioural_Issues">
+</label>
+
+<label>Childhood Autism Rating
+<input type="number" name="Childhood_Autism_Rating_Scale">
+</label>
+
+<label>Anxiety Disorder
+<input type="number" name="Anxiety_disorder">
+</label>
+
+<label>Gender
+<select name="Sex">
+<option>Male</option>
+<option>Female</option>
+</select>
+</label>
+
+<label>Jaundice
+<select name="Jaundice">
+<option>Yes</option>
+<option>No</option>
+</select>
+</label>
+
+<label>Family Member with ASD
+<select name="Family_mem_with_ASD">
+<option>Yes</option>
+<option>No</option>
+</select>
+</label>
+
+</div>
+
+<button type="submit">Predict Result</button>
+
+</form>
+
+</body>
+
+</html>

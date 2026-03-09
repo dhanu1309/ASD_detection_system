@@ -1,0 +1,57 @@
+{% extends "layout.html" %}
+
+{% block content %}
+
+<div class="row justify-content-center">
+
+<div class="col-md-8">
+
+<div class="progress mb-4" style="height:10px">
+<div class="progress-bar bg-success" style="width:100%"></div>
+</div>
+
+<div class="card p-4 shadow">
+
+<h3 class="mb-4">Week 4 – Development & Health</h3>
+
+<form method="POST">
+
+{% set questions = [
+('Delayed movement skills','w4_1'),
+('Delayed learning skills','w4_2'),
+('Unusual eating or sleeping habits','w4_3'),
+('Gastrointestinal issues','w4_4'),
+('Anxiety or excessive worry','w4_5')
+] %}
+
+{% for q,n in questions %}
+
+<div class="mb-3 d-flex justify-content-between align-items-center">
+
+<label class="form-label">{{q}}</label>
+
+<div class="btn-group">
+
+<input type="radio" class="btn-check" name="{{n}}" id="{{n}}0" value="0" required>
+<label class="btn btn-outline-secondary" for="{{n}}0">No</label>
+
+<input type="radio" class="btn-check" name="{{n}}" id="{{n}}1" value="1">
+<label class="btn btn-outline-primary" for="{{n}}1">Yes</label>
+
+</div>
+
+</div>
+
+{% endfor %}
+
+<button class="btn btn-success w-100">Predict Result</button>
+
+</form>
+
+</div>
+
+</div>
+
+</div>
+
+{% endblock %}

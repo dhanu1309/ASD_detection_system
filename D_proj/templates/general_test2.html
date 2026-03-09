@@ -1,0 +1,40 @@
+{% extends "layout.html" %}
+
+{% block content %}
+
+<div class="row justify-content-center">
+
+<div class="col-md-6">
+
+<div class="card shadow p-4">
+
+<h3 class="mb-4">General Test 2</h3>
+
+<form method="POST">
+
+<label class="form-label">Global Development Delay</label>
+<input type="number" name="Global_developoental_delay" class="form-control mb-3">
+
+<label class="form-label">Behavioural Issues</label>
+<input type="number" name="SocialORBehavioural_Issues" class="form-control mb-3">
+
+<label class="form-label">Childhood Autism Rating</label>
+<input type="number" name="Childhood_Autism_Rating_Scale" class="form-control mb-3">
+
+<label class="form-label">Anxiety Disorder</label>
+<input type="number" name="Anxiety_disorder" class="form-control mb-3">
+
+<label class="form-label">Social Responsiveness</label>
+<input type="number" name="Social_Responsiveness_Scale" class="form-control mb-3">
+
+<button class="btn btn-success w-100">Start Weekly Tests</button>
+
+</form>
+
+</div>
+
+</div>
+
+</div>
+
+{% endblock %}

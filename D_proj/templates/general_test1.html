@@ -1,0 +1,40 @@
+{% extends "layout.html" %}
+
+{% block content %}
+
+<div class="row justify-content-center">
+
+<div class="col-md-6">
+
+<div class="card shadow p-4">
+
+<h3 class="mb-4">General Test 1</h3>
+
+<form method="POST">
+
+<label class="form-label">Autism score</label>
+<input type="number" name="Qchat_10_Score" class="form-control mb-3">
+
+<label class="form-label">Speech Delay</label>
+<input type="number" name="Speech_Delay" class="form-control mb-3">
+
+<label class="form-label">Learning Disorder</label>
+<input type="number" name="Learning_disorder" class="form-control mb-3">
+
+<label class="form-label">Genetic Disorders</label>
+<input type="number" name="Genetic_Disorders" class="form-control mb-3">
+
+<label class="form-label">Depression</label>
+<input type="number" name="Depression" class="form-control mb-3">
+
+<button class="btn btn-primary w-100">Next</button>
+
+</form>
+
+</div>
+
+</div>
+
+</div>
+
+{% endblock %}

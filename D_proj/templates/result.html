@@ -1,0 +1,59 @@
+{% extends "layout.html" %}
+
+{% block content %}
+
+<div class="row justify-content-center">
+
+<div class="col-md-8">
+
+<div class="card shadow p-4">
+
+<h2 class="mb-4 text-center">Autism Screening Result</h2>
+
+<table class="table table-bordered">
+
+<tr>
+<th>Total Score</th>
+<td>{{score}}</td>
+</tr>
+
+<tr>
+<th>Risk Level</th>
+<td>
+<span class="badge bg-warning text-dark">{{risk}}</span>
+</td>
+</tr>
+
+<tr>
+<th>ML Prediction</th>
+<td>
+{% if res == "POSITIVE" %}
+<span class="badge bg-danger">{{res}}</span>
+{% elif res == "NEGATIVE" %}
+<span class="badge bg-success">{{res}}</span>
+{% else %}
+<span class="badge bg-secondary">{{res}}</span>
+{% endif %}
+</td>
+</tr>
+
+<tr>
+<th>Recommendation</th>
+<td>{{rec}}</td>
+</tr>
+
+</table>
+
+<div class="text-center mt-4">
+
+<a href="/" class="btn btn-primary">Return Home</a>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+{% endblock %}
